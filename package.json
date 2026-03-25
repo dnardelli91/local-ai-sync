@@ -1,0 +1,13 @@
+{
+  "name": "local-ai-sync",
+  "version": "0.1.0",
+  "description": "Local-First AI Sync Layer - Privacy by default, cloud optional",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "sync": "node src/sync.js"
+  },
+  "keywords": ["local-llm", "ai", "sync", "privacy", "ollama"],
+  "license": "MIT"
+}
